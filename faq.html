@@ -1,93 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FAQ — Loader Bot do Margonem</title>
-  <meta name="description" content="Najczęściej zadawane pytania o Loader Bot do Margonem: instalacja, 24h Trial, płatność BLIK, AntyCaptcha oraz przeniesienie licencji w razie bana." />
-  <link rel="canonical" href="https://mamasgretas.github.io/faq.html" />
-  <link rel="icon" type="image/png" href="logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Ile kosztuje Loader Bot do Margonem?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Licencja na 1 konto Margonem kosztuje 30 zł za 30 dni, a licencja do 5 kont kosztuje 50 zł za 30 dni. Płatność odbywa się kodem BLIK."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Czy mogę przetestować bota przed zakupem?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Tak, na serwerze Discord możesz odebrać darmowy 24-godzinny Trial z pełnymi funkcjami."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Co w przypadku bana konta w Margonem?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Nie ponosimy odpowiedzialności za blokady konta, ale jeśli konto zostanie zbanowane podczas korzystania z rozszerzenia, bezpłatnie przeniesiemy aktywną licencję na nowe konto lub konta."
-        }
+  <meta name="description" content="Najczęściej zadawane pytania o Loader Bot do Margonem: instalacja, 24h Trial, płatność BLIK, AntyCaptcha oraz przeniesienie licencji w razie bana.">
+  <link rel="canonical" href="https://mamasgretas.github.io/faq.html">
+  <link rel="icon" type="image/webp" href="assets/loader-icon.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="FAQ — Loader Bot do Margonem">
+  <meta property="og:description" content="Najczęściej zadawane pytania o Loader Bot do Margonem: instalacja, 24h Trial, płatność BLIK, AntyCaptcha oraz przeniesienie licencji w razie bana.">
+  <meta property="og:url" content="https://mamasgretas.github.io/faq.html">
+  <meta property="og:image" content="https://mamasgretas.github.io/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pl",
+  "url": "https://mamasgretas.github.io/faq.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jak pobrać i uruchomić Loader Bota?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dołącz na nasz serwer Discord, pobierz paczkę z kanału #klient, rozpakuj archiwum ZIP i załaduj folder w chrome://extensions (Tryb dewelopera → Załaduj rozpakowane). Następnie zaloguj się przez Discord w popupie rozszerzenia."
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Question",
+      "name": "Czy AntyCaptcha jest płatna dodatkowo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Wbudowana AntyCaptcha jest ładowana od razu w pakiecie za darmo — zarówno w 24h Trialu, jak i w licencji Klient."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jakie są dostępne pakiety i płatności?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "30 zł / 30 dni (1 konto Margonem) lub 50 zł / 30 dni (do 5 kont Margonem). Płatność kodem BLIK po otwarciu ticketa na Discordzie. Porównaj licencje."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Odpowiedzialność i przeniesienie licencji po banie",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie ponosimy odpowiedzialności za jakiekolwiek blokady (bany) konta wynikające z korzystania z rozszerzenia. Jeśli jednak Twoje konto zostało zbanowane podczas korzystania z naszego bota, bezpłatnie przeniesiemy aktywną licencję na Twoje nowe konto lub konta Margonem — wystarczy otworzyć ticket na Discordzie."
+      }
+    }
+  ]
+}</script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="index.html">
-      <img src="logo.png" alt="Loader Bot" />
-      <span>Loader Bot</span>
-    </a>
-    <nav>
-      <a href="cennik.html">Cennik</a>
-      <a href="poradniki.html">Poradniki</a>
-      <a href="blog.html">Blog</a>
-      <a class="active" href="faq.html">FAQ</a>
-    </nav>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="site-head">
+    <div class="head-inner shell">
+      <a href="./" class="brand" aria-label="Loader Bot – strona główna"><img src="assets/loader-icon.webp" alt="" width="32" height="32">Loader Bot</a>
+      <nav aria-label="Menu główne"><a href="cennik.html">Cennik</a> <a href="poradniki.html">Poradniki</a> <a href="blog.html">Blog</a> <a href="faq.html" aria-current="page">FAQ</a></nav>
+      <a class="discord-link" href="https://discord.gg/NyKuZk6Vv6">Discord <span aria-hidden="true">↗</span></a>
+    </div>
   </header>
-
-  <main class="page-wrap">
+  <main id="tresc" class="page-wrap shell">
     <h1><span class="pink">FAQ</span> — pytania i odpowiedzi</h1>
     <p class="page-lead">Najważniejsze informacje o instalacji, licencjach i wsparciu.</p>
 
     <div class="stack">
       <div class="panel">
-        <h3>Jak pobrać i uruchomić Loader Bota?</h3>
+        <h2 id="instalacja">Jak pobrać i uruchomić Loader Bota?</h2>
         <p>Dołącz na nasz serwer Discord, pobierz paczkę z kanału <strong>#klient</strong>, rozpakuj archiwum ZIP i załaduj folder w <strong>chrome://extensions</strong> (Tryb dewelopera → Załaduj rozpakowane). Następnie zaloguj się przez Discord w popupie rozszerzenia.</p>
       </div>
 
       <div class="panel">
-        <h3>Czy AntyCaptcha jest płatna dodatkowo?</h3>
+        <h2>Czy AntyCaptcha jest płatna dodatkowo?</h2>
         <p>Nie. Wbudowana AntyCaptcha jest ładowana od razu w pakiecie za darmo — zarówno w 24h Trialu, jak i w licencji Klient.</p>
       </div>
 
       <div class="panel">
-        <h3>Jakie są dostępne pakiety i płatności?</h3>
-        <p>30 zł / 30 dni (1 konto Margonem) lub 50 zł / 30 dni (do 5 kont Margonem). Płatność kodem BLIK po otwarciu ticketa na Discordzie.</p>
+        <h2>Jakie są dostępne pakiety i płatności?</h2>
+        <p>30 zł / 30 dni (1 konto Margonem) lub 50 zł / 30 dni (do 5 kont Margonem). Płatność kodem BLIK po otwarciu ticketa na Discordzie. <a href="cennik.html">Porównaj licencje</a>.</p>
       </div>
 
       <div class="panel danger">
-        <h3>Odpowiedzialność i przeniesienie licencji po banie</h3>
+        <h2>Odpowiedzialność i przeniesienie licencji po banie</h2>
         <p>Nie ponosimy odpowiedzialności za jakiekolwiek blokady (bany) konta wynikające z korzystania z rozszerzenia. Jeśli jednak Twoje konto zostało zbanowane podczas korzystania z naszego bota, bezpłatnie przeniesiemy aktywną licencję na Twoje nowe konto lub konta Margonem — wystarczy otworzyć ticket na Discordzie.</p>
       </div>
     </div>
   </main>
-
-  <footer>
-    <span>Loader Bot • Margonem</span>
-    <a href="https://discord.gg/NyKuZk6Vv6">Discord</a>
-  </footer>
+  <footer class="shell"><a class="footer-brand" href="./">Loader Bot</a><a href="faq.html#instalacja">Instrukcja instalacji</a><a href="https://discord.gg/NyKuZk6Vv6">Discord ↗</a></footer>
 </body>
 </html>
