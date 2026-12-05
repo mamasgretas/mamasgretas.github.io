@@ -106,3 +106,9 @@ footer { border-top: 1px solid var(--line); display: flex; align-items: center; 
   nav { gap: 1.1rem; }
   .mark-object { margin-left: 30%; }
 }
+
+.article h1, .panel h2 { overflow-wrap: anywhere; }
+.article .table-wrap { overflow-x: auto; }
+.article > ul { padding-left: 1.3rem; }
+.article > ul li { margin-block: .5rem; }
+.article > p + .table-wrap, .article > .table-wrap + p { margin-top: 1rem; }
